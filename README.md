@@ -1,5 +1,7 @@
 # Product Manager App
 
+🚀 **Live Demo**: [https://product-manager-app-ten.vercel.app/](https://product-manager-app-ten.vercel.app/)
+
 A full-stack, secure Product Manager Application built with React (Vite) on the frontend, Node + Express on the backend, and MongoDB (via Mongoose) as the database. It features complete JWT-based authentication and user-scoped product CRUD operations.
 
 ## Features
